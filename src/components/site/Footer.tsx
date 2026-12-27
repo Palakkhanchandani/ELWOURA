@@ -20,6 +20,7 @@ export function Footer() {
           <p className="eyebrow text-paper/50">Quick links</p>
           <ul className="mt-6 space-y-3">
             {NAV.map((n) => <li key={n.to}><Link to={n.to} className="text-paper/80 hover:text-paper">{n.label}</Link></li>)}
+            <li><Link to="/privacy-policy" className="text-paper/80 hover:text-paper">Privacy Policy</Link></li>
           </ul>
         </div>
         <div className="md:col-span-4">

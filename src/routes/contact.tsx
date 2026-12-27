@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Mail, Phone, MapPin, Send, CheckCircle2, MessageCircle, Loader2 } from "lucide-react";
@@ -115,6 +115,13 @@ function Contact() {
                   {SERVICES.map((s) => <option key={s.title}>{s.title}</option>)}
                 </select>
                 <textarea required name="message" rows={4} placeholder="Tell us about your project" className={`${field} md:col-span-2`} />
+                <p className="text-sm leading-relaxed text-muted-foreground md:col-span-2">
+                  We use the information you provide to respond to your enquiry and discuss our services. Please read our{" "}
+                  <Link to="/privacy-policy" className="font-medium text-teal underline underline-offset-4 transition-colors hover:text-ink">
+                    Privacy Policy
+                  </Link>{" "}
+                  to understand how your information is handled.
+                </p>
                 <div className="md:col-span-2">
                   <Magnetic>
                     <button
